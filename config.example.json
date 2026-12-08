@@ -1,0 +1,12 @@
+{
+  "roots": [
+    "~/Work"
+  ],
+  "pr_scope": "local",
+  "over_budget_pct": 200,
+  "stalled_minutes": 20,
+  "stale_pr_days": 30,
+  "ignore_repos": [],
+  "scan_depth": 5,
+  "stuck_hours": 24
+}
