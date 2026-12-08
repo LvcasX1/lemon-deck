@@ -1,0 +1,254 @@
+{
+  "generated_at": 1796689102,
+  "usage": {
+    "fetched_at": 1796689100,
+    "limits": [
+      {
+        "name": "session",
+        "label": "session",
+        "pct": 64,
+        "resets": "Dec 8 at 1:30am",
+        "tz": "America/Santiago"
+      },
+      {
+        "name": "week",
+        "label": "week (all models)",
+        "pct": 41,
+        "resets": "Dec 10 at 3pm",
+        "tz": "America/Santiago"
+      },
+      {
+        "name": "week_fable",
+        "label": "week (Fable)",
+        "pct": 88,
+        "resets": "Dec 10 at 3pm",
+        "tz": "America/Santiago"
+      }
+    ]
+  },
+  "repos": [
+    {
+      "slug": "acme/billing-api",
+      "path": "/Users/me/Work/acme/billing-api",
+      "cards": [
+        {
+          "key": "BIL-412",
+          "summary": "Retry failed invoices",
+          "stage": "needs-human",
+          "round": 2,
+          "round_limit": 3,
+          "agents": [
+            "implement"
+          ],
+          "since": "2026-12-07T21:10:00Z",
+          "needs_human": "pick retry backoff",
+          "waiting": null,
+          "pr": 231,
+          "gate": "PASS",
+          "cost_usd": 14.2,
+          "delta_pct": 60,
+          "waiting_s": 2100,
+          "wall_s": 7400
+        },
+        {
+          "key": "BIL-415",
+          "summary": "Tax rounding",
+          "stage": "implement",
+          "round": 1,
+          "round_limit": 3,
+          "agents": [
+            "implement"
+          ],
+          "since": "2026-12-07T23:40:00Z",
+          "needs_human": null,
+          "waiting": null,
+          "pr": null,
+          "gate": null,
+          "cost_usd": 3.9,
+          "delta_pct": -12,
+          "waiting_s": 300,
+          "wall_s": 2600
+        },
+        {
+          "key": "BIL-409",
+          "summary": "Webhook signatures",
+          "stage": "merge",
+          "round": 2,
+          "round_limit": 3,
+          "agents": [
+            "implement",
+            "review_loop"
+          ],
+          "since": "2026-12-07T20:02:00Z",
+          "needs_human": null,
+          "waiting": null,
+          "pr": 228,
+          "gate": "PASS",
+          "cost_usd": 21.7,
+          "delta_pct": 240,
+          "waiting_s": 5200,
+          "wall_s": 14800
+        }
+      ],
+      "loops": [
+        {
+          "pr": 228,
+          "mode": "fix",
+          "view": "approved",
+          "phase": "approved",
+          "round": 2,
+          "watching": true,
+          "age": 300,
+          "phase_age": 1800,
+          "stalled": false
+        },
+        {
+          "pr": 233,
+          "mode": "comment",
+          "view": "working",
+          "phase": "working",
+          "round": 1,
+          "watching": false,
+          "age": 2400,
+          "phase_age": 2700,
+          "stalled": true
+        }
+      ],
+      "prs": {
+        "mine": [
+          {
+            "number": 231,
+            "title": "feat: retry failed invoices",
+            "draft": false,
+            "url": "",
+            "updated_at": "2026-12-07T22:00:00Z"
+          },
+          {
+            "number": 228,
+            "title": "fix: verify webhook signatures",
+            "draft": false,
+            "url": "",
+            "updated_at": "2026-12-07T23:50:00Z"
+          }
+        ],
+        "reviewing": [
+          {
+            "number": 233,
+            "title": "chore: bump stripe sdk",
+            "draft": false,
+            "url": "",
+            "updated_at": "2026-12-07T23:30:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "acme/web-app",
+      "path": "/Users/me/Work/acme/web-app",
+      "cards": [
+        {
+          "key": "WEB-88",
+          "summary": "Dark mode toggle",
+          "stage": "internal-review",
+          "round": 3,
+          "round_limit": 3,
+          "agents": [
+            "implement"
+          ],
+          "since": "2026-12-07T23:52:00Z",
+          "needs_human": null,
+          "waiting": null,
+          "pr": null,
+          "gate": "FAIL",
+          "cost_usd": 9.4,
+          "delta_pct": 35,
+          "waiting_s": 900,
+          "wall_s": 6100
+        }
+      ],
+      "loops": [
+        {
+          "pr": 512,
+          "mode": "comment",
+          "view": "question",
+          "phase": "question",
+          "round": 1,
+          "watching": false,
+          "age": 4000,
+          "phase_age": 5400,
+          "stalled": false
+        }
+      ],
+      "prs": {
+        "mine": [],
+        "reviewing": [
+          {
+            "number": 512,
+            "title": "feat: onboarding checklist",
+            "draft": false,
+            "url": "",
+            "updated_at": "2026-12-07T21:00:00Z"
+          },
+          {
+            "number": 517,
+            "title": "fix: date picker locale",
+            "draft": false,
+            "url": "",
+            "updated_at": "2026-12-07T22:40:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "acme/infra",
+      "path": "/Users/me/Work/acme/infra",
+      "cards": [
+        {
+          "key": "OPS-12",
+          "summary": "Rotate DB creds",
+          "stage": "deploy-verify",
+          "round": 2,
+          "round_limit": 3,
+          "agents": [
+            "implement"
+          ],
+          "since": "2026-12-04T15:00:00Z",
+          "needs_human": null,
+          "waiting": null,
+          "pr": 70,
+          "gate": "PASS",
+          "cost_usd": 11.3,
+          "delta_pct": 18,
+          "waiting_s": 1500,
+          "wall_s": 6200,
+          "stuck": true
+        }
+      ],
+      "loops": [],
+      "prs": {
+        "mine": [
+          {
+            "number": 74,
+            "title": "feat: staging autoscaling",
+            "draft": true,
+            "url": "",
+            "updated_at": "2026-12-06T18:00:00Z"
+          }
+        ],
+        "reviewing": []
+      }
+    }
+  ],
+  "unmatched_loops": [],
+  "totals": {
+    "needs_you": 2,
+    "merge_ready": 1,
+    "gate_fail": 1,
+    "stalled": 1,
+    "over_budget": 1,
+    "to_review": 3,
+    "agents": 4,
+    "waiting_pct": 27,
+    "stuck": 1
+  }
+}
