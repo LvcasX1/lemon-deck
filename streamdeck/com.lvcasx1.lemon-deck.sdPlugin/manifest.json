@@ -1,0 +1,248 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "lemon deck",
+  "Version": "0.1.0.0",
+  "Author": "lvcasx1",
+  "Actions": [
+    {
+      "Name": "Repo",
+      "UUID": "com.lvcasx1.lemon-deck.dial.repo",
+      "Icon": "imgs/actions/repo",
+      "Tooltip": "Repos with lemon work: cards, loops and PRs. Turn to pick a repo.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "DisableAutomaticStates": true,
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Next / previous repo"
+        },
+        "Icon": "imgs/actions/repo-dial"
+      },
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Agents",
+      "UUID": "com.lvcasx1.lemon-deck.dial.agents",
+      "Icon": "imgs/actions/agents",
+      "Tooltip": "Cards and review loops of the selected repo. Turn to page.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "DisableAutomaticStates": true,
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Page cards and loops"
+        },
+        "Icon": "imgs/actions/agents-dial"
+      },
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "PRs",
+      "UUID": "com.lvcasx1.lemon-deck.dial.prs",
+      "Icon": "imgs/actions/prs",
+      "Tooltip": "My PRs and PRs to review in the selected repo. Turn to page.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "DisableAutomaticStates": true,
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Page PRs"
+        },
+        "Icon": "imgs/actions/prs-dial"
+      },
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Usage",
+      "UUID": "com.lvcasx1.lemon-deck.dial.usage",
+      "Icon": "imgs/actions/usage",
+      "Tooltip": "Plan limits from /usage. Turn to page.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "DisableAutomaticStates": true,
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Page limits"
+        },
+        "Icon": "imgs/actions/usage-dial"
+      },
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Needs you",
+      "UUID": "com.lvcasx1.lemon-deck.key.needs-you",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "Cards in needs-human and loops asking a question.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Merge ready",
+      "UUID": "com.lvcasx1.lemon-deck.key.merge-ready",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "Cards waiting for your merge yes.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Gate FAIL",
+      "UUID": "com.lvcasx1.lemon-deck.key.gate-fail",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "Cards whose last gate failed.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Stalled",
+      "UUID": "com.lvcasx1.lemon-deck.key.stalled",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "Review loops that stopped making progress.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Over budget",
+      "UUID": "com.lvcasx1.lemon-deck.key.over-budget",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "Cards over the cost baseline threshold.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "To review",
+      "UUID": "com.lvcasx1.lemon-deck.key.to-review",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "PRs waiting on your review.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Waiting %",
+      "UUID": "com.lvcasx1.lemon-deck.key.waiting",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "Share of card time spent waiting on a person.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Weekly",
+      "UUID": "com.lvcasx1.lemon-deck.key.weekly",
+      "Icon": "imgs/actions/metric",
+      "Tooltip": "Weekly plan limit and its reset.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/actions/key",
+          "ShowTitle": false
+        }
+      ]
+    }
+  ],
+  "Category": "lemon deck",
+  "CategoryIcon": "imgs/plugin/category-icon",
+  "CodePath": "bin/plugin.js",
+  "Description": "Read-only dashboard of lemon factory cards, review loops, PRs and plan limits.",
+  "Icon": "imgs/plugin/marketplace",
+  "SDKVersion": 3,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "Nodejs": {
+    "Version": "24",
+    "Debug": "enabled"
+  },
+  "UUID": "com.lvcasx1.lemon-deck"
+}
