@@ -1,0 +1,28 @@
+{
+  "name": "lemon-deck-streamdeck",
+  "private": true,
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.lvcasx1.lemon-deck\"",
+    "typecheck": "tsc --noEmit",
+    "preview": "esbuild scripts/preview.ts --bundle --platform=node --format=esm --outfile=.preview.mjs --log-level=warning && ../snapshot.sh > .snap.json && node .preview.mjs .snap.json ${REPO:-0} ${PAGE:-0} preview.svg && rsvg-convert preview.svg -o preview.png",
+    "screens": "esbuild scripts/screens.ts --bundle --platform=node --format=esm --outfile=.screens.mjs --log-level=warning && node .screens.mjs scripts/demo-snapshot.json ../docs/img && rm -f ../docs/img/*.svg"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@elgato/cli": "^1.10.6",
+    "@rollup/plugin-commonjs": "^29.0.2",
+    "@rollup/plugin-node-resolve": "^15.2.2",
+    "@rollup/plugin-terser": "^1.0.0",
+    "@rollup/plugin-typescript": "^12.1.0",
+    "@tsconfig/node20": "^20.1.2",
+    "@types/node": "~24.1.0",
+    "esbuild": "^0.28.2",
+    "rollup": "^4.0.2",
+    "tslib": "^2.6.2",
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^3.0.7"
+  }
+}
