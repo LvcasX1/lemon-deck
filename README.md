@@ -4,15 +4,9 @@ A read-only Stream Deck + dashboard for the [lemon](https://github.com/Lemontech
 
 It answers one question at a glance: **does anything need me right now?** Keys add up everything across every repo. The touch strip lets you look closer, one repo at a time.
 
-### On the real thing
-
-Captured from the Stream Deck app, with live data:
-
-![The plugin running in the Stream Deck app with live data](docs/img/app-live.png)
-
 ### Mockups
 
-The rest of the screenshots are **mockups**. The key and strip images come from the plugin's own renderer (`views.ts` and `render.ts`, the same SVGs it sends to the device), drawn from a demo snapshot with made-up repos (`streamdeck/scripts/demo-snapshot.json`) so that every state shows up. The device frame and dials are an illustration, and `rsvg-convert` draws the images, so fonts can differ slightly from Stream Deck's own renderer. Regenerate them with `npm run screens`.
+The screenshots are **mockups**. The key and strip images come from the plugin's own renderer (`views.ts` and `render.ts`, the same SVGs it sends to the device), drawn from a demo snapshot with made-up repos (`streamdeck/scripts/demo-snapshot.json`) so that every state shows up. The device frame and dials are an illustration, and `rsvg-convert` draws the images, so fonts can differ slightly from Stream Deck's own renderer. Regenerate them with `npm run screens`.
 
 ![The deck with every repo selected](docs/img/deck-all.png)
 
